@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Scraping | Dataset</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">Web <span>Scraping</span></h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="scraping.html">Web Scraping</a>
+        <a class="active" href="dataset.html">Dataset</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-title">
+    <p class="tag">DATA COLLECTION</p>
+    <h1>Scraped <span>Dataset</span></h1>
+    <p>Explore the collected website information.</p>
+</section>
+
+<section class="content">
+
+    <div class="stats">
+        <div class="stat">
+            <h2 id="totalRecords">0</h2>
+            <p>Total Records</p>
+        </div>
+        <div class="stat">
+            <h2 id="totalAuthors">0</h2>
+            <p>Unique Authors</p>
+        </div>
+        <div class="stat">
+            <h2 id="totalTags">0</h2>
+            <p>Unique Tags</p>
+        </div>
+    </div>
+
+    <div class="dataset-tools">
+        <input type="text" id="searchInput"
+        placeholder="Search quotes, authors or tags...">
+
+        <button class="btn" id="downloadBtn">
+            Download CSV ↓
+        </button>
+    </div>
+
+    <p id="recordCount">Loading dataset...</p>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Quote</th>
+                    <th>Author</th>
+                    <th>Tags</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+                <tr><td colspan="4">Loading...</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p id="datasetMessage" class="notice"></p>
+
+</section>
+
+<footer>
+    <h3>Web Scraping</h3>
+    <p>Web Scraping Project</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Scraping | Process</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2 class="logo">Web <span>Scraping</span></h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a class="active" href="scraping.html">Web Scraping</a>
+        <a href="dataset.html">Dataset</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="page-title">
+    <p class="tag">DATA EXTRACTION PROCESS</p>
+    <h1>Web <span>Scraping</span></h1>
+    <p>Understand how information is extracted from public websites.</p>
+</section>
+
+<section class="content">
+    <h2>How Web Scraping Works</h2>
+
+    <div class="cards">
+        <div class="card">
+            <div class="emoji">🌐</div>
+            <h3>Step 1: Website Access</h3>
+            <p>Connect to a public website using Python Requests.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">📝</div>
+            <h3>Step 2: HTML Parsing</h3>
+            <p>Read webpage HTML using BeautifulSoup.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🔍</div>
+            <h3>Step 3: Data Extraction</h3>
+            <p>Identify and extract required information.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">📁</div>
+            <h3>Step 4: Data Storage</h3>
+            <p>Save extracted information into a CSV file.</p>
+        </div>
+    </div>
+
+    <h2>Python Web Scraping</h2>
+    <p>We use Python libraries to extract quotes, authors and tags from a practice website.</p>
+
+    <div class="code-info">
+        <h3>Libraries Used</h3>
+        <p>Requests – Website connection</p>
+        <p>BeautifulSoup – HTML parsing</p>
+        <p>CSV – Dataset storage</p>
+    </div>
+
+    <h2>How to Run the Scraper</h2>
+    <pre>py -m pip install -r python/requirements.txt
+
+py python/scraper.py</pre>
+
+    <div class="notice">
+        Run the Python scraper on your computer. GitHub Pages
+        cannot execute Python directly. Upload the generated CSV
+        file to GitHub to display the updated dataset.
+    </div>
+
+    <a href="dataset.html" class="btn">View Dataset →</a>
+</section>
+
+<footer>
+    <h3>Web Scraping</h3>
+    <p> Web Scraping Project</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
